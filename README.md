@@ -40,7 +40,7 @@ pip install -r requirements.txt
 ### 2. Configurar Django
 
 ```bash
-cd backend_django/proyecto_django/
+cd backend_django/
 python manage.py migrate
 python manage.py createsuperuser  # Opcional, para panel de admin
 ```
@@ -80,6 +80,12 @@ Ejemplo de mensaje enviado:
   "timestamp": "2025-08-04T15:15:38.082025"
 }
 ```
+
+---
+
+## 📍 Rutas de los servidores
+Dashboard Django (panel administrativo y vista de sensores)
+http://localhost:8000/dashboard/
 
 ---
 
