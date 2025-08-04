@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard de Sensores</title>
+</head>
+<body>
+    <h1>Datos Recibidos</h1>
+    <table border="1">
+        <tr>
+            <th>Sensor</th>
+            <th>Tipo</th>
+            <th>Valor</th>
+            <th>Unidad</th>
+            <th>Fecha y Hora</th>
+        </tr>
+        {% for dato in datos %}
+        <tr>
+            <td>{{ dato.nombre_sensor }}</td>
+            <td>{{ dato.tipo_sensor }}</td>
+            <td>{{ dato.valor }}</td>
+            <td>{{ dato.unidad }}</td>
+            <td>{{ dato.timestamp }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

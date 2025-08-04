@@ -1,0 +1,40 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+*.egg-info/
+
+# Virtual environment
+.env/
+venv/
+env/
+
+# Database files
+*.sqlite3
+db.sqlite3
+
+# Media and static files (often handled by a separate storage solution in production)
+/media/
+/static_collected/
+
+# Log files
+*.log
+
+# Sensitive information (e.g., local settings with database credentials or API keys)
+local_settings.py
+settings_local.py
+*/settings/local.py
+
+# Editor and IDE specific files
+.idea/  # PyCharm
+.vscode/ # VS Code
+.DS_Store # macOS
+Thumbs.db # Windows
+
+# Test and coverage files
+.coverage
+.tox/
+
+# Other temporary or generated files
+*.pot
